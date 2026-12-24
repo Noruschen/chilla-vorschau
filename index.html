@@ -6,12 +6,12 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; worker-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#051e21">
-  <meta name="description" content="Chilla Mosby, Künstlerin in Sursee. Gemälde und Origami entdecken, durch die Galerie gehen und Chilla eine Tattoo-Idee schicken.">
+  <meta name="description" content="Chilla Mosby, Künstlerin in Sursee. Entdecke Papierfiguren in Öl, minimalistische Kunstdrucke und die Geschichten hinter den Werken in der Galerie.">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Entwurf · Chilla Mosby · Kunst & Tattoo-Motive in Sursee</title>
+  <title>Entwurf · Chilla Mosby · Malerei und Kunstdrucke aus Sursee</title>
   <link rel="icon" href="./kolibri.svg">
-  <script type="module" crossorigin src="./assets/index-DiIuM8BZ.js" integrity="sha256-g/YqBOkUAyPqTMg+GlFypyx9H1WrrSrgS8CoMRFSeV0="></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BA9D5DqS.css" integrity="sha256-X29aoGoOJuWIbQROA/pTQUXUKYQkE+I/83XvJw+G/PY=">
+  <script type="module" crossorigin src="./assets/index-kjtj9QZn.js" integrity="sha256-cq4dMDE2gGcQiMj/zjguIG6noNQRXneqiL/gKAhRNPU="></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BIdveNSv.css" integrity="sha256-mfBfgbHrqjbdHLEHfK7DqNrIWPFgtcX94D2Zw9pA0rE=">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
@@ -27,13 +27,12 @@
   </svg>
   <a class="skip" href="#kunst">Zur Kunst</a>
   <header id="header">
-    <a class="signature" href="#start" aria-label="Chilla Mosby, zum Anfang"><img src="./bilder/signatur.webp" alt="" width="520" height="362"></a>
+    <a class="home-link" href="#start" aria-label="Chilla Mosby, zum Anfang">Chilla Mosby</a>
     <nav id="navigation" aria-label="Hauptmenü">
       <a href="#chilla">Über mich</a>
       <a href="#kunst">Malerei</a>
       <a href="#galerie">Galerie</a>
       <button data-catalog>Werke & Preise</button>
-      <a href="#tattoo">Tattoo</a>
       <a href="#ausstellungen">Ausstellungen</a>
       <a class="mobile-contact" href="#kontakt">Kontakt</a>
     </nav>
@@ -50,21 +49,24 @@
         </picture>
       </div>
       <div class="intro">
-        <button class="flight" data-work="2082" aria-label="Kolibri im Original ansehen">
-          <span class="bird"><img src="./werke/2082-sm.webp" alt="Weisser Origami-Kolibri aus Chillas Ölgemälde" width="720" height="720"></span>
+        <button class="flight" data-work="2082" aria-label="Chillas Kolibri-Trilogie in Öl ansehen">
+          <span class="bird"><img src="./bilder/kolibri-3.png" alt="Weisser Origami-Kolibri von Chilla Mosby" width="1575" height="1575" fetchpriority="high"></span>
         </button>
         <h1 id="name">Chilla Mosby</h1>
-        <p class="disciplines"><a href="#kunst">Malerei</a> <svg><use href="#star"/></svg> <button data-catalog="Kunstdrucke" aria-label="Origami-Kunstdrucke ansehen">Origami</button> <svg><use href="#star"/></svg> <a href="#tattoo">Tattoo</a></p>
+        <p class="disciplines"><a href="#kunst">Ölmalerei</a> <svg aria-hidden="true"><use href="#star"/></svg> <button data-catalog="Kunstdrucke" aria-label="Minimal – Kunstdrucke ansehen">Minimal</button> <svg aria-hidden="true"><use href="#star"/></svg> <a href="#tattoo" aria-label="Ink – Kunstdrucke und Tattoo-Motive ansehen">Ink</a></p>
       </div>
       <a class="explore" href="#chilla">Entdecken<svg><use href="#down"/></svg></a>
-      <button id="sound" aria-pressed="false" aria-label="Klang einschalten"><span class="waves"><i></i><i></i><i></i><i></i><i></i></span><span>Ton aus</span></button>
+      <button id="sound" aria-pressed="false" aria-label="Naturklang" title="Blätterrauschen und Vogelstimmen">
+        <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="sound-label">Naturklang <span class="sound-state" aria-live="polite">aus</span></span>
+      </button>
       <a class="instagram" aria-label="Chilla auf Instagram" href="https://www.instagram.com/chillamosby/" target="_blank" rel="noopener noreferrer"><svg><use href="#insta"/></svg></a>
     </section>
     <section id="chilla" data-label="Über mich" aria-labelledby="about-title">
       <figure>
         <button id="portraits" aria-label="Nächstes Atelierfoto">
           <img class="portrait" src="./bilder/p3.webp" alt="Chilla Mosby vor ihren Bildern im Atelier" loading="lazy" width="1920" height="1280">
-          <i class="visitor" aria-hidden="true"><img src="./werke/2082-sm.webp" width="720" height="720" alt=""></i>
+          <i class="visitor" aria-hidden="true"><img src="./bilder/kolibri-1.png" width="1140" height="1302" loading="lazy" alt=""></i>
           <span><svg><use href="#right"/></svg></span>
         </button>
         <figcaption>Fotos von <a href="https://www.instagram.com/justine.rutz.moments/">Justine Rutz</a></figcaption>
@@ -83,21 +85,20 @@
         <button class="line-link" data-archive="berichte">Berichte & Interviews <svg><use href="#upRight"/></svg></button>
       </div>
     </section>
-    <section data-label="Malerei" id="kunst" aria-labelledby="featured-work">
+    <section data-label="Ölmalerei" id="kunst" aria-labelledby="featured-work">
       <div class="stage">
         <div id="leaves" aria-hidden="true"></div>
         <article class="painting">
-          <button data-work="2081" class="canvas" aria-label="Little helpers gross ansehen">
-            <img loading="lazy" src="./werke/2081.webp" width="950" height="1280" alt="Ein winziger Papierkäfer zwischen grossen grünen Blättern">
-            <span><svg><use href="#plus"/></svg></span><i class="lens" aria-hidden="true"><img src="./bilder/kaefer.jpg" loading="lazy" alt=""></i>
+          <button data-work="2064" class="canvas" aria-label="Lightness in der Galerie ansehen">
+            <img loading="lazy" src="./werke/2064.webp" width="1920" height="1146" alt="Ein weisses Papierboot spiegelt sich im dunkelgrünen Wasser">
+            <span><svg><use href="#plus"/></svg></span>
           </button>
           <div class="story">
             <p class="medium"></p>
-            <h2 id="featured-work">Little helpers</h2>
-            <p>Siehst du den kleinen Käfer auf dem Blatt? Mit der Lupe erkennst du sogar die Falten seines Panzers.</p>
+            <h2 id="featured-work">Lightness</h2>
+            <p>Mit diesem Papierboot hat meine Reise in die Welt des Origami begonnen. Erinnerst du dich an dein erstes Boot und den Augenblick, in dem es schwamm?</p>
             <div class="art-actions">
-              <button class="inspect" aria-pressed="false" aria-description="Mit dem Finger, der Maus oder den Pfeiltasten bewegen."><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg> <span>Lupe</span></button>
-              <button class="line-link" data-work="2081">Werk ansehen <svg><use href="#upRight"/></svg></button>
+              <button class="line-link" data-work="2064">Werk ansehen <svg><use href="#upRight"/></svg></button>
             </div>
           </div>
         </article>
@@ -105,30 +106,49 @@
     </section>
     <section id="galerie" data-label="Galerie" aria-label="Galerie der Werke">
       <button id="portal" aria-label="Galerie betreten">
-        <img src="./bilder/portal.webp" loading="lazy" alt="">
+        <span class="door-view" aria-hidden="true">
+          <span class="door-scene">
+            <img class="door-garden" src="./bilder/portal.webp" width="1672" height="941" loading="lazy" alt="">
+            <span class="side-frame"><img class="door-side" src="./werke/2477-sm.webp" width="533" height="720" loading="lazy" alt=""></span>
+            <img class="door-front" src="./werke/2081-sm.webp" width="534" height="720" loading="lazy" alt="">
+          </span>
+        </span>
         <span class="door-link">Galerie betreten <svg><use href="#right"/></svg></span>
       </button>
     </section>
-    <section id="tattoo" data-label="Tattoo" aria-labelledby="tattoo-title">
-      <div class="copy ink-heading">
-        <h2 id="tattoo-title">Tattoo-Motive</h2>
-        <p class="quote">Vom Papier auf die Haut</p>
-        <p>Für meine Kunstdrucke zeichne ich die Falten der Papiertiere nach. Drei davon kannst du hier als Tattoo-Motiv anfragen.</p>
-      </div>
+    <section id="tattoo" data-label="Ink" aria-labelledby="tattoo-title">
       <div class="print">
-        <div class="ink-illustration" aria-hidden="true">
-          <div id="whisper"></div>
-          <svg viewBox="0 0 510 426" fill="none" stroke="currentColor">
-            <g id="line-bird" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"></g>
+        <button type="button" class="ink-illustration" data-work="2029" aria-label="Kunstdruck ansehen – Die Tänzer des Lichts" aria-haspopup="dialog">
+          <span id="whisper" aria-hidden="true"></span>
+          <svg viewBox="0 0 510 426" aria-hidden="true">
+            <defs>
+              <linearGradient id="ink-gold" x1="0" y1="0" x2="1" y2=".68">
+                <stop offset="0" stop-color="#be9255"/>
+                <stop offset=".34" stop-color="#ffedbc"/>
+                <stop offset=".63" stop-color="#dfb574"/>
+                <stop offset=".85" stop-color="#fff0bb"/>
+                <stop offset="1" stop-color="#d8a760"/>
+              </linearGradient>
+            </defs>
+            <g id="line-bird" stroke="url(#ink-gold)" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"></g>
           </svg>
-          <img src="./bilder/signatur.webp" alt="" loading="lazy">
-        </div>
+          <span class="ink-signature" aria-hidden="true"></span>
+        </button>
         <div class="motifs" role="group" aria-label="Linienmotiv wählen"></div>
       </div>
-      <div class="copy ink-contact">
-        <p id="ink-note" aria-live="polite"></p>
-        <a class="cta" href="mailto:chilla.mosby@icloud.com?subject=Meine%20Tattoo-Idee"><span>Motiv anfragen</span> <svg><use href="#upRight"/></svg></a>
-        <button class="line-link" id="source-print" data-work="2029">Zum Kunstdruck «Die Tänzer des Lichts»</button>
+      <div class="ink-copy">
+        <div class="ink-voice" aria-live="polite" aria-atomic="true">
+          <h2 id="tattoo-title">Die Tänzer des Lichts</h2>
+          <p id="ink-note"></p>
+        </div>
+        <div class="ink-actions">
+          <button type="button" id="source-print" data-work="2029" aria-haspopup="dialog">Kunstdruck ansehen <svg aria-hidden="true"><use href="#upRight"/></svg></button>
+          <button type="button" id="ink-toggle" aria-expanded="false" aria-controls="ink-contact">Auch als Tattoo? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></button>
+        </div>
+        <div id="ink-contact" hidden>
+          <p></p>
+          <a id="ink-email" href="mailto:chilla.mosby@icloud.com">chilla.mosby@icloud.com</a>
+        </div>
       </div>
     </section>
     <section id="ausstellungen" data-label="Ausstellungen" aria-labelledby="ex-title">
