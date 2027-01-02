@@ -841,7 +841,7 @@ body.cma .cma-room-switch button[aria-pressed=true]{color:var(--deep);background
 .cma .probe-kasse section h2:first-child{margin-top:0}
 .cma .probe-kasse section h2+p{margin-top:-10px;margin-bottom:16px}
 .cma .probe-adresse{display:grid;gap:12px}
-.cma .probe-adresse>div:not(.probe-feld){display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cma .probe-adresse>div:not(.probe-feld,.probe-auswahl){display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .cma .probe-feld{color:#234b46;display:flex;flex-direction:column;justify-content:center;background:#f9fbf6;font-size:16px;line-height:1.27;border:1px solid #9fbaaf;border-radius:4px;padding:5px 9px;min-height:51px}
 .cma .probe-feld small{font-size:13px}
 .cma .probe-feld small+span{font-weight:500}
@@ -869,7 +869,7 @@ body.cma .cma-room-switch button[aria-pressed=true]{color:var(--deep);background
  .cma .probe-wahl label{padding:10px}
 }
 @media(max-width:480px){
- .cma .probe-adresse>div:not(.probe-feld){grid-template-columns:1fr}
+ .cma .probe-adresse>div:not(.probe-feld,.probe-auswahl){grid-template-columns:1fr}
  .cma .probe-waren .probe-artikel{grid-template-columns:68px 1fr;gap:9px 15px}
  .cma .probe-waren .probe-artikel>span{grid-column:2;grid-row:1;align-self:start;justify-self:end}
  .cma .probe-waren .probe-artikel div.wc-block-cart-item__product{grid-column:2;grid-row:1;padding-top:31px}
@@ -968,3 +968,16 @@ body.cma .cma-room-switch button[aria-pressed=true]{color:var(--deep);background
  .cma .probe-kasse .probe-gast{font-size:14px}
 }
 
+
+/* Auswahl zweier fiktiver Adressen, ohne freie Eingabe oder Übermittlung. */
+.cma .probe-auswahl{min-width:0;display:block}
+.cma .probe-feld:has(select){position:relative;min-height:51px;padding:0;text-align:left}
+.cma .probe-feld:has(select) small{pointer-events:none;position:absolute;left:10px;top:5px;font-size:12px;line-height:1.3}
+.cma .probe-feld select[data-beispiel]{-webkit-appearance:none;appearance:none;color:#234b46;background-color:transparent;display:block;width:100%;min-width:0;cursor:pointer;box-sizing:border-box;border-radius:4px;margin:0;border:none;padding:1px 29px 1px 9px;min-height:49px;font:400 16px/1.25 var(--sans);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cma .probe-feld.probe-gefuellt select[data-beispiel]{padding-block:16px 0}
+.cma .probe-feld:has(select)::after{position:absolute;right:14px;top:calc(50% - 5px);content:'';width:7px;height:7px;transform:rotate(45deg);border-bottom:1.6px solid #234b46;border-right:1.6px solid #234b46;pointer-events:none}
+.cma .probe-feld:has([aria-invalid=true]){outline:2px solid #ffb89d;outline-offset:1px}
+.cma .probe-feld select:focus-visible{outline:3px solid #e6c586;outline-offset:3px}
+.cma .probe-error,.cma .probe-hilfe{display:block;color:#ffceb8;font:500 15px/1.35 var(--sans);margin-top:7px}
+.cma .probe-kasse button.probe-wechsel{cursor:pointer;color:var(--gold);padding:0;text-underline-offset:4px;text-decoration:underline}
+.cma .probe-kasse .probe-adresse .probe-auswahl{display:block}
